@@ -117,11 +117,9 @@
 ---
 
 ### Speakwell
-A project I built recently using ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+A project I built recently using Python.
 
-- Deployed live on Vercel
-
-[Live Demo →](https://speakwell-2102508449.vercel.app/login)
+- Deployed live on Vercel  [Speakwell→](https://speakwell-2102508449.vercel.app/login)
 
 ###  Current Focus
 
